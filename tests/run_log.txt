@@ -1,0 +1,84 @@
+Session 1  |  tests/cases.txt
+
+minishell> echo start
+start
+minishell> 
+minishell>    	
+minishell> # A comment line
+minishell> ls -d .
+.
+minishell> /bin/echo one two three
+one two three
+minishell> echo $MINI_PARENT
+from_parent
+minishell> echo [$CSE233_UNSET]
+[]
+minishell> MSG=hello
+minishell> echo $MSG
+hello
+minishell> printenv MSG
+hello
+minishell> echo a=b x#y
+a=b x#y
+minishell> echo old > data.txt
+minishell> echo first > data.txt
+minishell> echo second >> data.txt
+minishell> cat < data.txt
+first
+second
+minishell> cat < data.txt | grep sec > result.txt
+minishell> cat result.txt
+second
+minishell> seq 1 90000 | wc -l
+90000
+minishell> yes | head -n 1
+y
+minishell> cat < missing.txt
+minishell: missing.txt: No such file or directory
+minishell> echo $?
+1
+minishell> echo bad > .
+minishell: .: Is a directory
+minishell> echo $?
+1
+minishell> cd
+minishell: cd: missing directory argument
+minishell> cd no-such-directory
+minishell: cd: no-such-directory: No such file or directory
+minishell> no_cmd_cse233
+minishell: no_cmd_cse233: No such file or directory
+minishell> echo $?
+127
+minishell> ls |
+minishell: syntax error, unexpected NEWLINE, expecting WORD
+minishell> echo $?
+2
+minishell> | ls
+minishell: syntax error, unexpected PIPE, expecting end of file or WORD or NEWLINE
+minishell> cat <
+minishell: syntax error, unexpected NEWLINE, expecting WORD
+minishell> echo ok | cat | cat
+minishell: syntax error, unexpected PIPE, expecting NEWLINE
+minishell> echo recovered
+recovered
+minishell> cd /tmp
+minishell> pwd
+/tmp
+minishell> echo $PWD
+/tmp
+minishell> pwd | wc -l
+1
+minishell> exit 0
+
+[Session 1 ended with status 0]
+
+Session 2  |  Background task, blank line, then Ctrl-D at the prompt
+
+minishell> sleep 0.1 &
+[bg 630]
+minishell> 
+[done 630]
+minishell> 
+
+[Session 2 ended with status 0]
+

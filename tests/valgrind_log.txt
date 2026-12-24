@@ -1,0 +1,89 @@
+==564== Memcheck, a memory error detector
+==564== Copyright (C) 2002-2024, and GNU GPL'd, by Julian Seward et al.
+==564== Using Valgrind-3.24.0 and LibVEX; rerun with -h for copyright info
+==564== Command: ./minishell
+==564== Parent PID: 7
+==564== 
+==584== 
+==584== FILE DESCRIPTORS: 3 open (3 std) at exit.
+==584== 
+==584== HEAP SUMMARY:
+==584==     in use at exit: 382 bytes in 7 blocks
+==584==   total heap usage: 212 allocs, 205 frees, 11,379 bytes allocated
+==584== 
+==584== LEAK SUMMARY:
+==584==    definitely lost: 0 bytes in 0 blocks
+==584==    indirectly lost: 0 bytes in 0 blocks
+==584==      possibly lost: 0 bytes in 0 blocks
+==584==    still reachable: 382 bytes in 7 blocks
+==584==         suppressed: 0 bytes in 0 blocks
+==584== Reachable blocks (those to which a pointer was found) are not shown.
+==584== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==584== 
+==584== For lists of detected and suppressed errors, rerun with: -s
+==584== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==586== 
+==586== FILE DESCRIPTORS: 3 open (3 std) at exit.
+==586== 
+==586== HEAP SUMMARY:
+==586==     in use at exit: 392 bytes in 8 blocks
+==586==   total heap usage: 232 allocs, 224 frees, 11,933 bytes allocated
+==586== 
+==586== LEAK SUMMARY:
+==586==    definitely lost: 0 bytes in 0 blocks
+==586==    indirectly lost: 0 bytes in 0 blocks
+==586==      possibly lost: 0 bytes in 0 blocks
+==586==    still reachable: 392 bytes in 8 blocks
+==586==         suppressed: 0 bytes in 0 blocks
+==586== Reachable blocks (those to which a pointer was found) are not shown.
+==586== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==586== 
+==586== For lists of detected and suppressed errors, rerun with: -s
+==586== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==588== 
+==588== FILE DESCRIPTORS: 3 open (3 std) at exit.
+==588== 
+==588== HEAP SUMMARY:
+==588==     in use at exit: 365 bytes in 6 blocks
+==588==   total heap usage: 266 allocs, 260 frees, 13,023 bytes allocated
+==588== 
+==588== LEAK SUMMARY:
+==588==    definitely lost: 0 bytes in 0 blocks
+==588==    indirectly lost: 0 bytes in 0 blocks
+==588==      possibly lost: 0 bytes in 0 blocks
+==588==    still reachable: 365 bytes in 6 blocks
+==588==         suppressed: 0 bytes in 0 blocks
+==588== Reachable blocks (those to which a pointer was found) are not shown.
+==588== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==588== 
+==588== For lists of detected and suppressed errors, rerun with: -s
+==588== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==593== 
+==593== FILE DESCRIPTORS: 3 open (3 std) at exit.
+==593== 
+==593== HEAP SUMMARY:
+==593==     in use at exit: 511 bytes in 10 blocks
+==593==   total heap usage: 356 allocs, 346 frees, 15,859 bytes allocated
+==593== 
+==593== LEAK SUMMARY:
+==593==    definitely lost: 0 bytes in 0 blocks
+==593==    indirectly lost: 0 bytes in 0 blocks
+==593==      possibly lost: 0 bytes in 0 blocks
+==593==    still reachable: 511 bytes in 10 blocks
+==593==         suppressed: 0 bytes in 0 blocks
+==593== Reachable blocks (those to which a pointer was found) are not shown.
+==593== To see them, rerun with: --leak-check=full --show-leak-kinds=all
+==593== 
+==593== For lists of detected and suppressed errors, rerun with: -s
+==593== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==564== 
+==564== FILE DESCRIPTORS: 3 open (3 std) at exit.
+==564== 
+==564== HEAP SUMMARY:
+==564==     in use at exit: 0 bytes in 0 blocks
+==564==   total heap usage: 365 allocs, 365 frees, 16,120 bytes allocated
+==564== 
+==564== All heap blocks were freed -- no leaks are possible
+==564== 
+==564== For lists of detected and suppressed errors, rerun with: -s
+==564== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

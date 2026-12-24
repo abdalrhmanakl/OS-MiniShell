@@ -1,0 +1,39 @@
+echo start
+
+   	
+# A comment line
+ls -d .
+/bin/echo one two three
+echo $MINI_PARENT
+echo [$CSE233_UNSET]
+MSG=hello
+echo $MSG
+printenv MSG
+echo a=b x#y
+echo old > data.txt
+echo first > data.txt
+echo second >> data.txt
+cat < data.txt
+cat < data.txt | grep sec > result.txt
+cat result.txt
+seq 1 90000 | wc -l
+yes | head -n 1
+cat < missing.txt
+echo $?
+echo bad > .
+echo $?
+cd
+cd no-such-directory
+no_cmd_cse233
+echo $?
+ls |
+echo $?
+| ls
+cat <
+echo ok | cat | cat
+echo recovered
+cd /tmp
+pwd
+echo $PWD
+pwd | wc -l
+exit 0

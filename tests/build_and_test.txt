@@ -1,0 +1,58 @@
+Linux x86_64
+gcc (Debian 14.2.0-19) 14.2.0
+GNU Make 4.4.1
+flex 2.6.4
+bison (GNU Bison) 3.8.2
+$ make clean
+rm -f minishell shell.tab.o lex.yy.o main.o builtins.o executor.o lex.yy.c shell.tab.c shell.tab.h
+$ make
+bison -d shell.y
+gcc -std=c11 -Wall -Wextra -g   -c -o shell.tab.o shell.tab.c
+flex shell.l
+gcc -std=c11 -Wall -Wextra -g   -c -o lex.yy.o lex.yy.c
+gcc -std=c11 -Wall -Wextra -g   -c -o main.o main.c
+gcc -std=c11 -Wall -Wextra -g   -c -o builtins.o builtins.c
+gcc -std=c11 -Wall -Wextra -g   -c -o executor.o executor.c
+gcc -std=c11 -Wall -Wextra -g  -o minishell shell.tab.o lex.yy.o main.o builtins.o executor.o 
+$ make test
+sh tests/test.sh
+01  PASS  Empty input and EOF
+02  PASS  Final line without newline
+03  PASS  Blank input, tabs and comments
+04  PASS  PATH search and growing argv
+05  PASS  Explicit relative path
+06  PASS  Missing program and recovery
+07  PASS  Existing file without execute permission
+08  PASS  cd persists in both shell and child
+09  PASS  Missing directory argument
+10  PASS  Invalid directory
+11  PASS  Extra directory argument
+12  PASS  Explicit exit stops further input
+13  PASS  Non-numeric exit
+14  PASS  Inherited and undefined variables
+15  PASS  Assignment, expansion and child inheritance
+16  PASS  Empty assignment
+17  PASS  Invalid variable name
+18  PASS  Literal equals and hash in words
+19  PASS  Overwrite, append and read
+20  PASS  Append creates a new file
+21  PASS  Missing input and recovery
+22  PASS  Invalid output target
+23  PASS  Built-in output restored
+24  PASS  Built-in input failure preserves shell
+25  PASS  Variable filename
+26  PASS  Pipe with both redirections
+27  PASS  Large producer
+28  PASS  Early reader exit
+29  PASS  Pipeline status from right side
+30  PASS  Pipeline built-in leaves parent unchanged
+31  PASS  Wait for slower left command
+32  PASS  Wait for slower right command
+33  PASS  Missing right command and status
+34  PASS  Missing left command
+35  PASS  Missing filename
+36  PASS  Reject a second pipe
+37  PASS  No execution of malformed line
+38  PASS  Background input isolation and reaping
+39  PASS  120 cycles with a 16-descriptor limit
+All 39 tests passed.
